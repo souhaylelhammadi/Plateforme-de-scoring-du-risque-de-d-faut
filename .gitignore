@@ -1,0 +1,22 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# Artefacts générés par le pipeline
+donnees/*.csv
+resultats/*.joblib
+resultats/*.json
+resultats/figures/*.html
+temp/*
+logs/*.log
+stockage/principale/**
+stockage/n1/**
+stockage/n2/**
+
+# On conserve l'arborescence
+!donnees/.gitkeep
+!stockage/principale/clients_normaux/.gitkeep
+!stockage/principale/clients_defaut/.gitkeep
+!stockage/n1/.gitkeep
+!stockage/n2/.gitkeep
